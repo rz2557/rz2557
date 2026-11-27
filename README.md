@@ -1,35 +1,28 @@
-# Hi, I'm Rishan 👋
+# Hi, I'm Rishan Abebe
 
-Economics + CS student at **NYU** (graduating December 2026) and Data Science Intern at **Talabat**.
+Data scientist focused on **experimentation and causal inference**. I study what drives product results and build the tools and methods that help teams decide what to ship next. Data Science Intern at **Talabat** (Delivery Hero); Economics at **NYU Abu Dhabi**, graduating December 2026.
 
-## What I'm working on
+Portfolio: [rz2557.github.io/Portfolio](https://rz2557.github.io/Portfolio/) | [LinkedIn](https://www.linkedin.com/in/rishan-abebe-93b650266/) | [rz2557@nyu.edu](mailto:rz2557@nyu.edu)
 
-- **Capstone:** a surrogate-index method that estimates long-term product impact from short-term experiment data, so teams can make ship/stop decisions sooner.
-- **Experimentation tooling:** a power-analysis app and a SQL/BigQuery pipeline used by 15+ analysts.
-- **Causal inference:** event-study and difference-in-differences work on how early-career job loss affects earnings.
+## What I work on
+
+- **Experimentation tooling:** self-serve power analysis and an automated experiment pipeline (SQL, BigQuery, R Shiny) used by analysts at Talabat.
+- **Long-term impact from short-term data:** a surrogate-index method that predicts an experiment's long-term outcome from its early data (built on Talabat experiments, so the code is not public).
+- **Causal inference in economics:** event-study and difference-in-differences analysis of how early-career job loss affects earnings.
 
 ## Featured project
 
-### [Early-Career Job Displacement and Earnings](https://github.com/rz2557/job-displacement-earnings)
-
-Survey-weighted event-study and diff-in-diff on the NLSY79, comparing 2,026 displaced workers with 1,056 continuously employed ones. Displaced workers were not behind before the layoff, then fell behind and stayed behind. Covers covariate balance, propensity weighting, attrition checks and pre-trend tests.
-
-`Python` `statsmodels` `causal inference`
+**[What does losing a job early in a career cost?](https://github.com/rz2557/job-displacement-earnings)**
+Survey-weighted event study and difference-in-differences on the NLSY79, comparing 2,026 displaced workers with 1,056 continuously employed ones, with covariate-balance and attrition checks. Preliminary result: earnings fall about 0.6 log points over the first five years relative to controls; long-run effects remain model-dependent.
 
 ## Other projects
 
-- [Heart_Disease_Prediction](https://github.com/rz2557/Heart_Disease_Prediction): classification on clinical data
-- [Life_expectancy](https://github.com/rz2557/Life_expectancy): cross-country life-expectancy modelling
-- [Portfolio](https://rz2557.github.io/Portfolio/): personal site
+- [Life Expectancy Prediction](https://github.com/rz2557/Life_expectancy): regression models on WHO data (R² = 0.89 with gradient boosting).
+- [Heart Disease Prediction](https://github.com/rz2557/Heart_Disease_Prediction): supervised classifiers compared on precision, recall and F1.
+- [Multilingual Dictionary](https://github.com/rz2557/Multilingual-Dictionary) and [Library Management System](https://github.com/rz2557/Library-Management-System): C++ projects built on custom data structures.
 
-## Tools
+## Tech
 
-**Languages:** SQL, Python, R, C++, Stata
-**Experimentation:** A/B testing, power analysis, CUPED, causal inference
-**Libraries and tools:** pandas, NumPy, scikit-learn, statsmodels, BigQuery, Git, Tableau, R Shiny, Streamlit
-
-**AI:** I use Claude and AI coding agents daily to prototype, debug and explore data, and I verify what they produce.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/rishan-abebe-93b650266/) · [Portfolio](https://rz2557.github.io/Portfolio/) · rz2557@nyu.edu
+- **Experimentation and statistics:** A/B testing, power analysis, CUPED, causal inference, hypothesis testing
+- **Languages and tools:** Python, R, SQL, BigQuery, R Shiny, Git, Tableau
+- **AI tools:** Claude and AI coding agents for prototyping and analysis; I review and test everything they generate
