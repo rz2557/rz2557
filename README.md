@@ -1,6 +1,6 @@
 # Hi, I'm Rishan 👋
 
-Economics + CS student at **NYU Abu Dhabi** (graduating December 2026) and Data Science Intern at **Talabat**.
+Economics + CS student at **NYU** (graduating December 2026) and Data Science Intern at **Talabat**.
 
 ## What I'm working on
 
